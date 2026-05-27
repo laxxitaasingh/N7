@@ -17,15 +17,6 @@ export function PaperlessCta({ variant = "standalone", titleId }: PaperlessCtaPr
     >
       <div className={styles.card}>
         <Image
-          className={styles.leftWatermark}
-          src={paperlessCta.watermark.src}
-          alt={paperlessCta.watermark.alt}
-          width={paperlessCta.watermark.width}
-          height={paperlessCta.watermark.height}
-          sizes="(max-width: 720px) 110vw, 760px"
-          aria-hidden="true"
-        />
-        <Image
           className={styles.rightWatermark}
           src={paperlessCta.watermark.src}
           alt={paperlessCta.watermark.alt}

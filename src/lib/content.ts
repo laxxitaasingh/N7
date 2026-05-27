@@ -289,7 +289,7 @@ export const paperlessCta = {
 } as const;
 
 export const digitalBankingFeature = {
-  marquee: ["N7", "Say", "👋", "to the new way of banking", "CB7", "Say"],
+  marquee: ["N7", "*", "Say", "👋", "to the new way of banking", "*", "CB7", "*"],
   title: "Digital banking out-of-the-box",
   description:
     "N7 helps your financial institution improve the client experience, automate and optimize procedures",

@@ -7,8 +7,6 @@
 .marquee {
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 34px;
   width: 100vw;
   margin-left: calc(50% - 50vw);
   height: 85px;
@@ -22,11 +20,38 @@
   white-space: nowrap;
 }
 
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 26s linear infinite;
+}
+
+.marquee:hover .marqueeTrack {
+  animation-play-state: paused;
+}
+
+.marqueeGroup {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  padding-right: 34px;
+}
+
 .marqueeItem {
   display: inline-flex;
   align-items: center;
   gap: 34px;
   flex: 0 0 auto;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
 }
 
 .brandWord {
@@ -348,9 +373,17 @@
 
 @media (max-width: 720px) {
   .marquee {
-    gap: 16px;
     height: 60px;
     font-size: 22px;
+  }
+
+  .marqueeTrack {
+    animation-duration: 18s;
+  }
+
+  .marqueeGroup {
+    gap: 16px;
+    padding-right: 16px;
   }
 
   .marqueeItem {
@@ -396,6 +429,12 @@
 
   .featureCopy ul {
     margin-top: 28px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation: none;
   }
 }
 

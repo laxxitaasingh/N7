@@ -17,6 +17,7 @@ export default function Home() {
       <SolutionsSection />
       <CoreBankingFeature />
       <BankingOperationsFeature />
+      <PaperlessCta titleId="paperless-title-standalone-mid" />
       <DigitalBankingFeature />
       <InsightsSection />
       <CaseStudiesSection />

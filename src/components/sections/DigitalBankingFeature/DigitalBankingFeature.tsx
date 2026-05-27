@@ -9,21 +9,10 @@ export function DigitalBankingFeature() {
   return (
     <section className={styles.section} aria-labelledby="digital-banking-title">
       <div className={styles.marquee} aria-label="N7 banking announcement">
-        {digitalBankingFeature.marquee.map((item, index, items) => (
-          <span key={`${item}-${index}`} className={styles.marqueeItem}>
-            {index > 0 && item !== "👋" && items[index - 1] !== "👋" ? (
-              <span className={styles.star} aria-hidden="true" />
-            ) : null}
-            <span
-              className={[
-                item === "N7" || item === "CB7" ? styles.brandWord : "",
-                item === "👋" ? styles.hand : "",
-              ].join(" ")}
-            >
-              {item}
-            </span>
-          </span>
-        ))}
+        <div className={styles.marqueeTrack}>
+          <MarqueeItems />
+          <MarqueeItems ariaHidden />
+        </div>
       </div>
 
       <div className={styles.canvas}>
@@ -74,6 +63,29 @@ export function DigitalBankingFeature() {
         </div>
       </div>
     </section>
+  );
+}
+
+function MarqueeItems({ ariaHidden = false }: { ariaHidden?: boolean }) {
+  return (
+    <div className={styles.marqueeGroup} aria-hidden={ariaHidden ? "true" : undefined}>
+      {digitalBankingFeature.marquee.map((item, index) => (
+        <span key={`${item}-${index}`} className={styles.marqueeItem}>
+          {item === "*" ? (
+            <span className={styles.star} aria-hidden="true" />
+          ) : (
+            <span
+              className={[
+                item === "N7" || item === "CB7" ? styles.brandWord : "",
+                item === "👋" ? styles.hand : "",
+              ].join(" ")}
+            >
+              {item}
+            </span>
+          )}
+        </span>
+      ))}
+    </div>
   );
 }
 

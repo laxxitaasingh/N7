@@ -26,7 +26,7 @@ export function CaseStudiesSection() {
         <div className={styles.footer}>
           <div className={styles.controls} aria-label="Case study carousel controls">
             <button className={styles.arrowButton} type="button" aria-label="Previous case study" onClick={() => move(-1)}>
-              <span aria-hidden="true">-&lt;</span>
+              <span aria-hidden="true">←</span>
             </button>
 
             <div className={styles.dots} aria-label="Case study slides">
@@ -43,13 +43,13 @@ export function CaseStudiesSection() {
             </div>
 
             <button className={styles.arrowButton} type="button" aria-label="Next case study" onClick={() => move(1)}>
-              <span aria-hidden="true">-&gt;</span>
+              <span aria-hidden="true">→</span>
             </button>
           </div>
 
           <a className={styles.viewAll} href={caseStudiesSection.viewAll.href}>
             {caseStudiesSection.viewAll.label}
-            <span aria-hidden="true">-&gt;</span>
+            <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>

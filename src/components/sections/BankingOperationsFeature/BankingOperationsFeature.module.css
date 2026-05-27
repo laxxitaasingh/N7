@@ -7,63 +7,61 @@
 
 .inner {
   display: grid;
-  grid-template-columns: minmax(0, 720px) minmax(0, 700px);
+  grid-template-columns: minmax(0, 690px) minmax(0, 640px);
   align-items: center;
-  column-gap: 80px;
+  column-gap: 60px;
   width: min(100%, 1440px);
   min-height: 681px;
   margin: 0 auto;
-  padding: 83px 0 78px;
+  padding: 76px 70px 78px;
 }
 
 .dashboardFrame {
   justify-self: start;
-  width: 692px;
-  height: 446px;
+  /* width: 646px; */
+  /* height: 400px; */
   overflow: hidden;
-  /* border: 1px solid #005bed; */
-  /* border-radius: 0 15px 0 0; */
-  /* box-shadow: 0 0 0 1px rgba(0, 91, 237, 0.12); */
-  transform: translateX(-111px);
+  transform: translateX(-48px);
 }
 
 .dashboardFrame::after {
   display: block;
-  width: calc(100% + 80px);
+  width: calc(100% + 92px);
   height: 30px;
   margin-top: -1px;
-  border: 1px solid #005bed;
-  border-radius: 0 0 7px 0;
+  /* border: 1px solid #005bed; */
+  border-left: 0;
+  border-radius: 0 0 8px 0;
   content: "";
 }
 
 .dashboard {
   display: block;
   width: 100%;
-  height: 414px;
+  height: 415px;
   object-fit: cover;
-  object-position: left top;
-  filter: saturate(0.82) brightness(0.74);
+  object-position: 43% 0;
 }
 
 .copy {
-  max-width: 667px;
+  max-width: 620px;
+  padding-top: 4px;
 }
 
 .copy h2 {
-  max-width: 662px;
+  max-width: 610px;
   margin: 0;
   color: #e7f2f5;
-  font-size: 35px;
+  font-size: 28px;
   font-weight: 400;
   letter-spacing: 0;
-  line-height: 1.28;
+  line-height: 1.3;
 }
 
 .eyebrow {
-  margin: 54px 0 0;
+  margin: 48px 0 0;
   color: rgba(231, 242, 245, 0.9);
-  font-size: 22px;
+  font-size: 18px;
   font-weight: 700;
   letter-spacing: 0;
   line-height: 1;
@@ -71,14 +69,14 @@
 
 .benefits {
   display: grid;
-  grid-template-columns: minmax(0, 385px) minmax(0, 350px);
-  gap: 52px;
-  margin-top: 31px;
+  grid-template-columns: minmax(0, 330px) minmax(0, 290px);
+  gap: 50px;
+  margin-top: 30px;
 }
 
 .benefitList {
   display: grid;
-  gap: 21px;
+  gap: 10px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -86,11 +84,11 @@
 
 .benefitList li {
   display: grid;
-  grid-template-columns: 27px minmax(0, 1fr);
-  gap: 14px;
+  grid-template-columns: 24px minmax(0, 1fr);
+  gap: 13px;
   align-items: start;
   color: rgba(231, 242, 245, 0.68);
-  font-size: 21px;
+  font-size: 17px;
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.27;
@@ -100,13 +98,13 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   margin-top: 2px;
   border-radius: 999px;
   background: linear-gradient(135deg, #1597ff 0%, #044ad5 100%);
   color: #ffffff;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 700;
   line-height: 1;
 }
@@ -127,7 +125,7 @@
     order: 2;
     width: min(100%, 760px);
     height: auto;
-    aspect-ratio: 692 / 446;
+    aspect-ratio: 700 / 474;
     transform: none;
   }
 
@@ -143,13 +141,13 @@
   }
 
   .copy h2 {
-    font-size: 30px;
+    font-size: 24px;
     line-height: 1.22;
   }
 
   .eyebrow {
     margin-top: 38px;
-    font-size: 19px;
+    font-size: 17px;
   }
 
   .benefits {
@@ -165,7 +163,7 @@
   .benefitList li {
     grid-template-columns: 24px minmax(0, 1fr);
     gap: 12px;
-    font-size: 17px;
+    font-size: 16px;
     line-height: 1.33;
   }
 
@@ -186,10 +184,10 @@
   }
 
   .copy h2 {
-    font-size: 27px;
+    font-size: 24px;
   }
 
   .benefitList li {
-    font-size: 15px;
+    font-size: 14px;
   }
 }

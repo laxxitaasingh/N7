@@ -1,6 +1,6 @@
 .section {
   overflow: hidden;
-  background: #001214;
+  background: #000d12;
   color: var(--text);
 }
 
@@ -36,7 +36,7 @@
   padding: 25px 60px 31px 24px;
   overflow: hidden;
   border-radius: 16px;
-  background: rgba(0, 33, 38, 0.86);
+  background: #01141b;
   opacity: 1;
   transition:
     background 180ms ease,
@@ -151,41 +151,48 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 31px;
+  gap: 38px;
 }
 
 .arrowButton {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 43px;
-  height: 43px;
-  border: 1px solid var(--cyan);
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 2px solid var(--cyan);
   border-radius: 999px;
   background: transparent;
   color: var(--cyan);
   cursor: pointer;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
-    "Courier New", monospace;
-  font-size: 18px;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  font-size: 34px;
+  font-weight: 300;
   line-height: 1;
   transition:
+    border-color 180ms ease,
     background 180ms ease,
     color 180ms ease,
     transform 180ms ease;
 }
 
+.arrowButton span {
+  display: block;
+  transform: translateY(-2px);
+}
+
 .dots {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 12px;
 }
 
 .dot {
-  width: 11px;
-  height: 11px;
+  width: 14px;
+  height: 14px;
   padding: 0;
-  border: 1px solid rgba(16, 174, 242, 0.52);
+  border: 1px solid rgba(16, 174, 242, 0.68);
   border-radius: 999px;
   background: transparent;
   cursor: pointer;
@@ -196,9 +203,9 @@
 }
 
 .activeDot {
-  width: 38px;
-  background: rgba(16, 174, 242, 0.48);
-  border-color: rgba(16, 174, 242, 0.48);
+  width: 56px;
+  background: rgba(16, 174, 242, 0.52);
+  border-color: rgba(16, 174, 242, 0.52);
 }
 
 .viewAll {
@@ -206,12 +213,12 @@
   display: inline-flex;
   grid-column: 3;
   justify-self: end;
-  gap: 8px;
+  gap: 9px;
   align-items: center;
   color: var(--cyan);
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
     "Courier New", monospace;
-  font-size: 12px;
+  font-size: 20px;
   font-weight: 500;
   letter-spacing: 0;
   line-height: 1;
@@ -223,9 +230,9 @@
 
 .viewAll::after {
   position: absolute;
-  bottom: -6px;
+  bottom: -9px;
   left: 0;
-  width: 45px;
+  width: 55px;
   height: 1px;
   background: currentColor;
   content: "";
@@ -239,6 +246,7 @@
 
 .arrowButton:hover {
   background: var(--cyan);
+  border-color: var(--cyan);
   color: #001214;
   transform: translateY(-2px);
 }
@@ -379,12 +387,29 @@
   }
 
   .controls {
-    gap: 22px;
+    gap: 20px;
   }
 
   .arrowButton {
-    width: 39px;
-    height: 39px;
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+  }
+
+  .dots {
+    gap: 9px;
+  }
+
+  .dot {
+    width: 11px;
+    height: 11px;
+  }
+
+  .activeDot {
+    width: 42px;
+  }
+
+  .viewAll {
     font-size: 16px;
   }
 }

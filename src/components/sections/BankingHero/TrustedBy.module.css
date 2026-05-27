@@ -48,6 +48,11 @@
 @media (max-width: 720px) {
   .trustedBlock {
     margin-top: 18px;
+    text-align: center;
+  }
+
+  .logoStrip {
+    justify-content: center;
   }
 
   .logoStrip img {
