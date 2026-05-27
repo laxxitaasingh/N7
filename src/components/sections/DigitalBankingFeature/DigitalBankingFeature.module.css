@@ -1,0 +1,416 @@
+.section {
+  overflow: hidden;
+  background: #eaf6fb;
+  color: #001214;
+}
+
+.marquee {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 34px;
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+  height: 85px;
+  overflow: hidden;
+  background: #ffffff;
+  color: #000b0d;
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.marqueeItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 34px;
+  flex: 0 0 auto;
+}
+
+.brandWord {
+  color: #0c86ef;
+}
+
+.hand {
+  display: inline-block;
+  font-size: 39px;
+  line-height: 1;
+  transform: translateY(2px);
+}
+
+.star {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+}
+
+.star::before,
+.star::after {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 42px;
+  height: 2px;
+  background: #abb5ba;
+  content: "";
+  transform: translate(-50%, -50%);
+}
+
+.star::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.star {
+  background:
+    linear-gradient(45deg, transparent calc(50% - 1px), #abb5ba calc(50% - 1px), #abb5ba calc(50% + 1px), transparent calc(50% + 1px)),
+    linear-gradient(-45deg, transparent calc(50% - 1px), #abb5ba calc(50% - 1px), #abb5ba calc(50% + 1px), transparent calc(50% + 1px));
+}
+
+.canvas {
+  position: relative;
+  width: min(100%, 1440px);
+  min-height: 2678px;
+  margin: 0 auto;
+  padding: 73px 80px 80px;
+}
+
+.canvas::before {
+  position: absolute;
+  top: 67px;
+  left: 305px;
+  width: 650px;
+  height: 385px;
+  /* border: 1px solid rgba(0, 119, 219, 0.24); */
+  color: transparent;
+  font-size: 560px;
+  font-weight: 700;
+  line-height: 0.7;
+  -webkit-text-stroke: 1px rgba(0, 119, 219, 0.24);
+  content: "N7";
+}
+
+.canvas::after {
+  position: absolute;
+  right: -310px;
+  bottom: 432px;
+  width: 760px;
+  height: 760px;
+  border: 1px solid rgba(0, 119, 219, 0.18);
+  border-radius: 50%;
+  content: "";
+}
+
+.intro,
+.featureCopy,
+.phoneHome,
+.phoneCard,
+.phoneProfile,
+.cta {
+  position: relative;
+  z-index: 1;
+}
+
+.intro {
+  width: 300px;
+}
+
+.intro h2 {
+  margin: 0;
+  color: #001214;
+  font-size: 38px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.2;
+}
+
+.intro p {
+  margin: 28px 0 0;
+  color: rgba(0, 18, 20, 0.62);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.32;
+}
+
+.demoButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 46px;
+  margin-top: 28px;
+  border-radius: 6px;
+  background: linear-gradient(100deg, var(--cyan) 0%, var(--blue) 100%);
+  color: #ffffff;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: uppercase;
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.demoButton:hover {
+  box-shadow: 0 18px 42px rgba(0, 100, 255, 0.22);
+  transform: translateY(-2px);
+}
+
+.learnMore {
+  position: relative;
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  margin-top: 20px;
+  color: #0b80e9;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.learnMore::after {
+  position: absolute;
+  left: 0;
+  bottom: -7px;
+  width: 30px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.demoButton:focus-visible,
+.learnMore:focus-visible {
+  outline: 3px solid rgba(0, 124, 230, 0.55);
+  outline-offset: 4px;
+}
+
+.phoneHome {
+  position: absolute;
+  top: 72px;
+  left: 604px;
+  width: 260px;
+  height: auto;
+}
+
+.phoneCard {
+  position: absolute;
+  top: 780px;
+  right: 207px;
+  width: 262px;
+  height: auto;
+}
+
+.phoneProfile {
+  position: absolute;
+  top: 1450px;
+  left: 603px;
+  width: 260px;
+  height: auto;
+}
+
+.featureCopy {
+  width: 300px;
+}
+
+.featureCopy h3 {
+  margin: 0;
+  color: rgba(0, 18, 20, 0.86);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.featureCopy p {
+  margin: 28px 0 0;
+  color: rgba(0, 18, 20, 0.6);
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.32;
+}
+
+.featureCopy ul {
+  display: grid;
+  gap: 18px;
+  margin: 41px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.featureCopy li {
+  display: grid;
+  grid-template-columns: 18px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  color: rgba(0, 18, 20, 0.68);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  margin-top: 1px;
+  border-radius: 999px;
+  background: #0d74e7;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.regulatory {
+  position: absolute;
+  top: 190px;
+  right: 81px;
+}
+
+.legacy {
+  position: absolute;
+  top: 904px;
+  left: 620px;
+}
+
+.branches {
+  position: absolute;
+  top: 1590px;
+  right: 151px;
+}
+
+.cta {
+  position: absolute;
+  right: 80px;
+  bottom: 76px;
+  left: 80px;
+}
+
+@media (max-width: 1180px) {
+  .marquee {
+    font-size: 30px;
+  }
+
+  .canvas {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+    gap: 72px 48px;
+    min-height: auto;
+    padding: 70px 48px 80px;
+  }
+
+  .canvas::before {
+    left: 18%;
+  }
+
+  .intro,
+  .featureCopy,
+  .phoneHome,
+  .phoneCard,
+  .phoneProfile,
+  .cta {
+    position: relative;
+    inset: auto;
+  }
+
+  .intro,
+  .featureCopy {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .phoneHome,
+  .phoneCard,
+  .phoneProfile {
+    width: min(100%, 260px);
+    justify-self: center;
+  }
+
+  .cta {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 720px) {
+  .marquee {
+    gap: 16px;
+    height: 60px;
+    font-size: 22px;
+  }
+
+  .marqueeItem {
+    gap: 16px;
+  }
+
+  .star {
+    width: 28px;
+    height: 28px;
+  }
+
+  .star::before,
+  .star::after {
+    width: 28px;
+  }
+
+  .hand {
+    font-size: 24px;
+  }
+
+  .canvas {
+    grid-template-columns: 1fr;
+    gap: 42px;
+    padding: 54px 24px 64px;
+  }
+
+  .canvas::before {
+    top: 70px;
+    left: 10%;
+    font-size: 300px;
+    opacity: 0.55;
+  }
+
+  .intro h2 {
+    font-size: 32px;
+  }
+
+  .phoneHome,
+  .phoneCard,
+  .phoneProfile {
+    width: min(72vw, 245px);
+  }
+
+  .featureCopy ul {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 430px) {
+  .canvas {
+    padding: 46px 18px 56px;
+  }
+
+  .intro h2 {
+    font-size: 29px;
+  }
+
+  .phoneHome,
+  .phoneCard,
+  .phoneProfile {
+    width: min(78vw, 230px);
+  }
+}

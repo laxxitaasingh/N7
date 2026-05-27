@@ -1,0 +1,1 @@
+export { CoreBankingFeature } from "./CoreBankingFeature";

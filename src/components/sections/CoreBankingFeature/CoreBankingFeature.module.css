@@ -1,0 +1,259 @@
+.section {
+  position: relative;
+  min-height: 619px;
+  overflow: hidden;
+  background: #001214;
+  color: var(--text);
+}
+
+.watermark {
+  position: absolute;
+  top: 139px;
+  left: -10px;
+  z-index: 0;
+  width: 958px;
+  height: auto;
+  opacity: 0.42;
+  pointer-events: none;
+  user-select: none;
+}
+
+.inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 560px minmax(0, 1fr);
+  align-items: center;
+  width: min(100%, 1440px);
+  min-height: 619px;
+  margin: 0 auto;
+  padding: 62px 0 70px 80px;
+}
+
+.copy {
+  width: 560px;
+  padding-top: 4px;
+}
+
+.copy h2 {
+  margin: 0;
+  color: #e7f2f5;
+  font-size: 46px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.27;
+}
+
+.copy p {
+  width: 380px;
+  margin: 24px 0 0;
+  color: rgba(231, 242, 245, 0.66);
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.25;
+}
+
+.demoButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 208px;
+  height: 49px;
+  margin-top: 37px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: linear-gradient(100deg, var(--cyan) 0%, var(--blue) 100%);
+  color: #ffffff;
+  box-shadow: 0 18px 46px rgba(0, 64, 255, 0.18);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: uppercase;
+  transition:
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.demoButton:hover {
+  box-shadow: 0 22px 52px rgba(0, 113, 255, 0.26);
+  transform: translateY(-2px);
+}
+
+.learnMore {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 29px;
+  color: #10bdf7;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1;
+  text-transform: uppercase;
+  transition:
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.learnMore::after {
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 46px;
+  height: 1px;
+  background: currentColor;
+  content: "";
+}
+
+.learnMore:hover {
+  color: #37d4ff;
+  transform: translateX(3px);
+}
+
+.demoButton:focus-visible,
+.learnMore:focus-visible {
+  outline: 3px solid rgba(16, 174, 242, 0.85);
+  outline-offset: 4px;
+}
+
+.dashboardFrame {
+  width: 673px;
+  height: 547px;
+  overflow: hidden;
+  /* border: 1px solid #009dec; */
+  /* border-radius: 17px 0 0 0; */
+  /* box-shadow: 0 0 0 1px rgba(0, 157, 236, 0.12); */
+  transform: translateX(318px);
+}
+
+.dashboard {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+  filter: saturate(0.9) brightness(0.78);
+}
+
+@media (max-width: 1180px) {
+  .section {
+    min-height: auto;
+  }
+
+  .watermark {
+    top: 96px;
+    left: -180px;
+    width: 920px;
+  }
+
+  .inner {
+    grid-template-columns: 1fr;
+    row-gap: 58px;
+    min-height: auto;
+    padding: 88px 48px 80px;
+  }
+
+  .copy {
+    width: min(100%, 560px);
+  }
+
+  .copy h2 {
+    font-size: 40px;
+  }
+
+  .dashboardFrame {
+    justify-self: start;
+    width: min(100%, 780px);
+    height: auto;
+    aspect-ratio: 740 / 458;
+    border-radius: 17px;
+    transform: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .watermark {
+    top: 104px;
+    left: -305px;
+    width: 780px;
+    opacity: 0.28;
+  }
+
+  .inner {
+    row-gap: 38px;
+    padding: 58px 24px 64px;
+  }
+
+  .copy {
+    width: 100%;
+  }
+
+  .copy h2 {
+    max-width: 360px;
+    font-size: 30px;
+    line-height: 1.2;
+  }
+
+  .copy p {
+    width: 100%;
+    max-width: 390px;
+    margin-top: 18px;
+    font-size: 15px;
+    line-height: 1.36;
+  }
+
+  .demoButton {
+    width: min(100%, 235px);
+    height: 48px;
+    margin-top: 28px;
+    font-size: 13px;
+  }
+
+  .learnMore {
+    margin-top: 24px;
+    font-size: 13px;
+  }
+
+  .dashboardFrame {
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 1.42;
+  }
+
+  .dashboard {
+    object-position: 8% top;
+  }
+}
+
+@media (max-width: 430px) {
+  .inner {
+    padding: 50px 18px 58px;
+  }
+
+  .copy h2 {
+    max-width: 330px;
+    font-size: 28px;
+  }
+
+  .copy p {
+    max-width: 310px;
+  }
+
+  .watermark {
+    top: 88px;
+    left: -335px;
+    width: 720px;
+  }
+
+  .dashboardFrame {
+    aspect-ratio: 1.28;
+    border-radius: 14px;
+  }
+}
