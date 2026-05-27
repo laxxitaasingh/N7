@@ -89,6 +89,30 @@
     color 160ms ease;
 }
 
+.menuButton {
+  display: none;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #edf5f7;
+  cursor: pointer;
+}
+
+.menuButton span {
+  display: block;
+  width: 34px;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+  transition:
+    opacity 160ms ease,
+    transform 160ms ease;
+}
+
+.menuButton span + span {
+  margin-top: 8px;
+}
+
 .demoButton:hover {
   border-color: #ffffff;
   background: #ffffff;
@@ -97,7 +121,8 @@
 
 .logo:focus-visible,
 .navLink:focus-visible,
-.demoButton:focus-visible {
+.demoButton:focus-visible,
+.menuButton:focus-visible {
   outline: 2px solid rgba(16, 174, 242, 0.9);
   outline-offset: 3px;
 }
@@ -144,34 +169,75 @@
 @media (max-width: 720px) {
   .header {
     top: 14px;
-    width: calc(100% - 60px);
+    width: calc(100% - 28px);
     height: auto;
     min-height: auto;
-    border-radius: 12px;
+    border-color: rgba(237, 245, 247, 0.12);
+    border-radius: 18px;
+    background: rgba(24, 31, 32, 0.56);
   }
 
   .inner {
-    grid-template-columns: auto 1fr;
+    grid-template-columns: auto 1fr auto;
+    column-gap: 18px;
     height: auto;
-    padding: 16px 16px 15px;
-    row-gap: 14px;
+    padding: 17px 20px;
+    row-gap: 16px;
+  }
+
+  .logo {
+    order: 1;
+    font-size: 38px;
+    font-weight: 600;
+  }
+
+  .demoButton {
+    order: 2;
+    justify-self: end;
+    width: min(188px, 46vw);
+    height: 44px;
+    border-color: #0089ff;
+    border-radius: 12px;
+    font-size: 15px;
+  }
+
+  .menuButton {
+    order: 3;
+    display: inline-flex;
+    justify-self: end;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
   }
 
   .nav {
-    order: 3;
+    order: 4;
     grid-column: 1 / -1;
-    display: flex;
+    display: none;
     flex-wrap: wrap;
     justify-content: center;
     gap: 12px 22px;
     width: 100%;
-    overflow: visible;
-    padding-bottom: 0;
+    padding: 12px 0 2px;
+    border-top: 1px solid rgba(237, 245, 247, 0.1);
   }
 
-  .demoButton {
-    width: 150px;
-    height: 34px;
+  .navOpen {
+    display: flex;
+  }
+
+  .headerOpen .menuButton span:first-child {
+    transform: translateY(10px) rotate(45deg);
+  }
+
+  .headerOpen .menuButton span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .headerOpen .menuButton span:last-child {
+    transform: translateY(-10px) rotate(-45deg);
   }
 }
 
@@ -183,8 +249,9 @@
   }
 
   .inner {
-    padding: 14px 14px 15px;
-    row-gap: 13px;
+    column-gap: 12px;
+    padding: 14px 16px;
+    row-gap: 14px;
   }
 
   .nav {
@@ -207,23 +274,44 @@
   }
 
   .demoButton {
-    width: 142px;
-    height: 32px;
-    border-radius: 6px;
+    width: min(164px, 43vw);
+    height: 38px;
+    border-radius: 10px;
   }
 
   .logo {
-    font-size: 29px;
+    font-size: 34px;
+  }
+
+  .menuButton {
+    width: 38px;
+    height: 38px;
+  }
+
+  .menuButton span {
+    width: 30px;
+  }
+
+  .menuButton span + span {
+    margin-top: 7px;
   }
 }
 
 @media (max-width: 360px) {
   .navLink,
   .demoButton {
-    font-size: 8px;
+    font-size: 9px;
   }
 
   .demoButton {
-    width: 128px;
+    width: 132px;
+  }
+
+  .logo {
+    font-size: 30px;
+  }
+
+  .menuButton {
+    width: 34px;
   }
 }
